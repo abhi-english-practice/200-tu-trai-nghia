@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>200 English Antonyms Test · Ms.Uyen</title>
+<style>
+:root{--ink:#152033;--muted:#667085;--line:#d7dde7;--paper:#fff;--bg:#f4f6f8;--navy:#183f70;--soft:#eef3f9;--danger:#b42318}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+button,input{font:inherit}
+button{cursor:pointer}
+.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topin{max-width:1180px;margin:auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.title{font-weight:850;font-size:14px;letter-spacing:.04em}
+.source{margin-left:auto;font-size:12px;color:var(--muted)}
+.counter{font-size:12px;font-weight:800;color:var(--navy);white-space:nowrap}
+.wrap{max-width:1180px;margin:20px auto 70px;padding:0 16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 8px 26px rgba(25,36,53,.06)}
+.setup{padding:18px}
+.setup h1{margin:0 0 4px;font-size:20px}
+.setup p{margin:0 0 15px;color:var(--muted);font-size:13px}
+.info{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px}
+.field label{display:block;font-size:11px;font-weight:800;color:#475467;margin-bottom:5px}
+.field input{width:100%;border:1px solid #c8d0dc;border-radius:9px;padding:10px 11px;outline:none}
+.field input:focus{border-color:#6c8db8;box-shadow:0 0 0 3px rgba(24,63,112,.10)}
+.primary,.secondary{border:0;border-radius:9px;padding:10px 14px;font-weight:800}
+.primary{background:var(--navy);color:#fff}
+.secondary{background:var(--soft);color:#27364a}
+.note{margin:13px 0;padding:10px 12px;border:1px dashed #c8d0dc;border-radius:10px;background:#fafbfc;color:#475467;font-size:12px;line-height:1.5}
+.test{display:none}
+.toolbar{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);position:sticky;top:41px;background:#fff;z-index:9;border-radius:14px 14px 0 0}
+.progress{height:7px;flex:1;background:#e9edf2;border-radius:99px;overflow:hidden}
+.bar{height:100%;width:0;background:var(--navy)}
+.words{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:8px 10px 14px}
+.col{padding:0 10px;border-right:1px solid #edf0f4}
+.col:last-child{border-right:0}
+.row{display:grid;grid-template-columns:30px minmax(72px,1fr) 10px minmax(88px,1.1fr);align-items:center;gap:5px;min-height:38px;border-bottom:1px solid #f0f2f5}
+.num{font-size:11px;color:#667085;text-align:right;font-variant-numeric:tabular-nums}
+.word{font-weight:750;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dash{color:#98a2b3;text-align:center}
+.ans{width:100%;min-width:0;border:1px solid #cbd3df;border-radius:7px;padding:7px 8px;font-size:13px;outline:none;background:#fff}
+.ans:focus{border-color:#5f82af;box-shadow:0 0 0 2px rgba(24,63,112,.10)}
+.ans.filled{background:#f5faf8;border-color:#b9d7cb}
+.submitbar{display:flex;justify-content:flex-end;gap:10px;padding:14px;border-top:1px solid var(--line)}
+.submitbar .primary:disabled{opacity:.45;cursor:not-allowed}
+.finish{display:none;padding:18px;margin-top:14px}
+.finish h2{margin:0 0 8px;font-size:18px}
+.finish p{margin:0 0 14px;color:#475467;font-size:13px}
+#missingText{margin-right:auto;font-size:12px;color:var(--muted);align-self:center}
+.footer{text-align:center;font-size:11px;color:var(--muted);margin-top:14px}
+#printReport{display:none}
+@media(max-width:980px){.words{grid-template-columns:repeat(2,minmax(0,1fr))}.col:nth-child(2){border-right:0}.col:nth-child(3){border-top:1px solid #e8edf2}.col:nth-child(4){border-top:1px solid #e8edf2;border-right:0}}
+@media(max-width:600px){
+ .info{grid-template-columns:1fr}
+ .words{grid-template-columns:1fr;padding:4px 8px 12px}
+ .col{border-right:0!important;border-top:0!important;padding:0 4px}
+ .row{grid-template-columns:28px minmax(82px,1fr) 8px minmax(100px,1.25fr)}
+ .toolbar{top:41px}
+}
+@media print{
+ @page{size:A4;margin:10mm}
+ body{background:#fff}
+ .top,.wrap{display:none!important}
+ #printReport{display:block!important;font-family:Arial,sans-serif;color:#111}
+ .ph{border-bottom:2px solid #111;padding-bottom:7px;margin-bottom:8px}
+ .pt{font-size:17px;font-weight:800}
+ .ps{font-size:10px;color:#555;margin-top:3px}
+ .pm{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;font-size:10px;margin:8px 0}
+ table{width:100%;border-collapse:collapse;font-size:8px}
+ th,td{border:1px solid #b8b8b8;padding:3px 4px;vertical-align:middle}
+ th{background:#f1f1f1;text-align:left}
+ tr{break-inside:avoid}
+ .pf{font-size:8px;color:#666;margin-top:6px;display:flex;justify-content:space-between}
+}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="topin">
+  <div class="title">200 ENGLISH ANTONYMS TEST</div>
+  <div class="source">Nguồn: Ms.Uyen</div>
+  <div class="counter" id="counter">0/200</div>
+ </div>
+</header>
+
+<main class="wrap">
+ <section class="card setup" id="setup">
+  <h1>Fast antonym recall</h1>
+  <p>Giữ nguyên từ bên trái. Học sinh tự gõ từ trái nghĩa vào ô bên phải.</p>
+  <div class="info">
+   <div class="field"><label>Họ và tên *</label><input id="studentName" placeholder="Nhập họ và tên"></div>
+   <div class="field"><label>Lớp *</label><input id="studentClass" placeholder="Ví dụ: 10A1"></div>
+   <div class="field"><label>SBD / Mã HS</label><input id="studentId" placeholder="Không bắt buộc"></div>
+  </div>
+  <div class="note">Toàn bộ <b>200 từ</b> được giữ đúng thứ tự theo ảnh nguồn. Chỉ cột từ trái nghĩa bên phải được ẩn và thay bằng ô nhập đáp án. Không hiện đáp án trong lúc làm.</div>
+  <button class="primary" id="startBtn">Bắt đầu</button>
+ </section>
+
+ <section class="card test" id="test">
+  <div class="toolbar">
+   <div class="progress"><div class="bar" id="bar"></div></div>
+   <button class="secondary" id="firstEmptyBtn" type="button">Tới ô trống</button>
+  </div>
+  <div class="words" id="words"></div>
+  <div class="submitbar">
+   <span id="missingText">Còn 200 ô trống</span>
+   <button class="primary" id="submitBtn" disabled>Nộp bài</button>
+  </div>
+ </section>
+
+ <section class="card finish" id="finish">
+  <h2>Đã hoàn thành 200/200</h2>
+  <p>Bài đã khóa. Xuất PDF để nộp giáo viên. PDF không hiển thị đáp án chuẩn.</p>
+  <button class="primary" id="pdfBtn">Xuất PDF</button>
+ </section>
+ <div class="footer">Nguồn: Ms.Uyen</div>
+</main>
+
+<section id="printReport"></section>
+
+<script>
+const DATA = [{"n": 1, "left": "Hot", "answer": "Cold"}, {"n": 2, "left": "Big", "answer": "Small"}, {"n": 3, "left": "Tall", "answer": "Short"}, {"n": 4, "left": "Fast", "answer": "Slow"}, {"n": 5, "left": "Happy", "answer": "Sad"}, {"n": 6, "left": "Rich", "answer": "Poor"}, {"n": 7, "left": "Old", "answer": "Young"}, {"n": 8, "left": "Early", "answer": "Late"}, {"n": 9, "left": "Open", "answer": "Close"}, {"n": 10, "left": "Light", "answer": "Dark"}, {"n": 11, "left": "Easy", "answer": "Difficult"}, {"n": 12, "left": "Hard", "answer": "Soft"}, {"n": 13, "left": "Strong", "answer": "Weak"}, {"n": 14, "left": "Clean", "answer": "Dirty"}, {"n": 15, "left": "Full", "answer": "Empty"}, {"n": 16, "left": "Thick", "answer": "Thin"}, {"n": 17, "left": "Heavy", "answer": "Light"}, {"n": 18, "left": "High", "answer": "Low"}, {"n": 19, "left": "Near", "answer": "Far"}, {"n": 20, "left": "Up", "answer": "Down"}, {"n": 21, "left": "In", "answer": "Out"}, {"n": 22, "left": "Left", "answer": "Right"}, {"n": 23, "left": "Before", "answer": "After"}, {"n": 24, "left": "First", "answer": "Last"}, {"n": 25, "left": "Begin", "answer": "End"}, {"n": 26, "left": "Start", "answer": "Stop"}, {"n": 27, "left": "Buy", "answer": "Sell"}, {"n": 28, "left": "Give", "answer": "Take"}, {"n": 29, "left": "Win", "answer": "Lose"}, {"n": 30, "left": "Love", "answer": "Hate"}, {"n": 31, "left": "Accept", "answer": "Reject"}, {"n": 32, "left": "Allow", "answer": "Forbid"}, {"n": 33, "left": "Arrive", "answer": "Depart"}, {"n": 34, "left": "Attack", "answer": "Defend"}, {"n": 35, "left": "Build", "answer": "Destroy"}, {"n": 36, "left": "Create", "answer": "Destroy"}, {"n": 37, "left": "Enter", "answer": "Exit"}, {"n": 38, "left": "Expand", "answer": "Contract"}, {"n": 39, "left": "Increase", "answer": "Decrease"}, {"n": 40, "left": "Include", "answer": "Exclude"}, {"n": 41, "left": "Push", "answer": "Pull"}, {"n": 42, "left": "Rise", "answer": "Fall"}, {"n": 43, "left": "Save", "answer": "Spend"}, {"n": 44, "left": "Send", "answer": "Receive"}, {"n": 45, "left": "Teach", "answer": "Learn"}, {"n": 46, "left": "Borrow", "answer": "Lend"}, {"n": 47, "left": "Catch", "answer": "Throw"}, {"n": 48, "left": "Come", "answer": "Go"}, {"n": 49, "left": "Laugh", "answer": "Cry"}, {"n": 50, "left": "Live", "answer": "Die"}, {"n": 51, "left": "Marry", "answer": "Divorce"}, {"n": 52, "left": "Pass", "answer": "Fail"}, {"n": 53, "left": "Remember", "answer": "Forget"}, {"n": 54, "left": "Speak", "answer": "Listen"}, {"n": 55, "left": "Ask", "answer": "Answer"}, {"n": 56, "left": "Buy", "answer": "Return"}, {"n": 57, "left": "Connect", "answer": "Disconnect"}, {"n": 58, "left": "Encourage", "answer": "Discourage"}, {"n": 59, "left": "Agree", "answer": "Disagree"}, {"n": 60, "left": "Appear", "answer": "Disappear"}, {"n": 61, "left": "Brave", "answer": "Cowardly"}, {"n": 62, "left": "Calm", "answer": "Excited"}, {"n": 63, "left": "Careful", "answer": "Careless"}, {"n": 64, "left": "Clever", "answer": "Stupid"}, {"n": 65, "left": "Polite", "answer": "Rude"}, {"n": 66, "left": "Honest", "answer": "Dishonest"}, {"n": 67, "left": "Humble", "answer": "Proud"}, {"n": 68, "left": "Kind", "answer": "Cruel"}, {"n": 69, "left": "Lazy", "answer": "Active"}, {"n": 70, "left": "Noisy", "answer": "Quiet"}, {"n": 71, "left": "Patient", "answer": "Impatient"}, {"n": 72, "left": "Safe", "answer": "Dangerous"}, {"n": 73, "left": "Sharp", "answer": "Dull"}, {"n": 74, "left": "Simple", "answer": "Complex"}, {"n": 75, "left": "Smooth", "answer": "Rough"}, {"n": 76, "left": "Sweet", "answer": "Bitter"}, {"n": 77, "left": "Warm", "answer": "Cool"}, {"n": 78, "left": "Wet", "answer": "Dry"}, {"n": 79, "left": "Wide", "answer": "Narrow"}, {"n": 80, "left": "Wise", "answer": "Foolish"}, {"n": 81, "left": "Beautiful", "answer": "Ugly"}, {"n": 82, "left": "Cheap", "answer": "Expensive"}, {"n": 83, "left": "Common", "answer": "Rare"}, {"n": 84, "left": "Deep", "answer": "Shallow"}, {"n": 85, "left": "Fresh", "answer": "Stale"}, {"n": 86, "left": "Friendly", "answer": "Unfriendly"}, {"n": 87, "left": "Generous", "answer": "Stingy"}, {"n": 88, "left": "Gentle", "answer": "Harsh"}, {"n": 89, "left": "Healthy", "answer": "Sick"}, {"n": 90, "left": "Important", "answer": "Unimportant"}, {"n": 91, "left": "Innocent", "answer": "Guilty"}, {"n": 92, "left": "Modern", "answer": "Ancient"}, {"n": 93, "left": "Natural", "answer": "Artificial"}, {"n": 94, "left": "Permanent", "answer": "Temporary"}, {"n": 95, "left": "Positive", "answer": "Negative"}, {"n": 96, "left": "Private", "answer": "Public"}, {"n": 97, "left": "Regular", "answer": "Irregular"}, {"n": 98, "left": "Right", "answer": "Wrong"}, {"n": 99, "left": "Serious", "answer": "Funny"}, {"n": 100, "left": "Success", "answer": "Failure"}, {"n": 101, "left": "Ancient", "answer": "Modern"}, {"n": 102, "left": "Better", "answer": "Worse"}, {"n": 103, "left": "Bold", "answer": "Timid"}, {"n": 104, "left": "Bright", "answer": "Dim"}, {"n": 105, "left": "Busy", "answer": "Idle"}, {"n": 106, "left": "Certain", "answer": "Uncertain"}, {"n": 107, "left": "Civil", "answer": "Uncivil"}, {"n": 108, "left": "Correct", "answer": "Incorrect"}, {"n": 109, "left": "Domestic", "answer": "Foreign"}, {"n": 110, "left": "Empty", "answer": "Full"}, {"n": 111, "left": "Equal", "answer": "Unequal"}, {"n": 112, "left": "Exact", "answer": "Approximate"}, {"n": 113, "left": "Faithful", "answer": "Unfaithful"}, {"n": 114, "left": "Famous", "answer": "Unknown"}, {"n": 115, "left": "Flexible", "answer": "Rigid"}, {"n": 116, "left": "Frequent", "answer": "Rare"}, {"n": 117, "left": "Future", "answer": "Past"}, {"n": 118, "left": "Gain", "answer": "Loss"}, {"n": 119, "left": "Graceful", "answer": "Clumsy"}, {"n": 120, "left": "Guilty", "answer": "Innocent"}, {"n": 121, "left": "Hope", "answer": "Despair"}, {"n": 122, "left": "Joy", "answer": "Sorrow"}, {"n": 123, "left": "Junior", "answer": "Senior"}, {"n": 124, "left": "Legal", "answer": "Illegal"}, {"n": 125, "left": "Maximum", "answer": "Minimum"}, {"n": 126, "left": "Minor", "answer": "Major"}, {"n": 127, "left": "Native", "answer": "Foreign"}, {"n": 128, "left": "Optimistic", "answer": "Pessimistic"}, {"n": 129, "left": "Permanent", "answer": "Temporary"}, {"n": 130, "left": "Plenty", "answer": "Scarcity"}, {"n": 131, "left": "Possible", "answer": "Impossible"}, {"n": 132, "left": "Powerful", "answer": "Weak"}, {"n": 133, "left": "Present", "answer": "Absent"}, {"n": 134, "left": "Profit", "answer": "Loss"}, {"n": 135, "left": "Pure", "answer": "Impure"}, {"n": 136, "left": "Rapid", "answer": "Slow"}, {"n": 137, "left": "Real", "answer": "Fake"}, {"n": 138, "left": "Reward", "answer": "Punishment"}, {"n": 139, "left": "Rough", "answer": "Smooth"}, {"n": 140, "left": "Rural", "answer": "Urban"}, {"n": 141, "left": "Secure", "answer": "Insecure"}, {"n": 142, "left": "Silent", "answer": "Loud"}, {"n": 143, "left": "Skillful", "answer": "Unskilled"}, {"n": 144, "left": "Solid", "answer": "Liquid"}, {"n": 145, "left": "Sour", "answer": "Sweet"}, {"n": 146, "left": "Special", "answer": "Ordinary"}, {"n": 147, "left": "Straight", "answer": "Crooked"}, {"n": 148, "left": "Success", "answer": "Defeat"}, {"n": 149, "left": "Superior", "answer": "Inferior"}, {"n": 150, "left": "Thick", "answer": "Slim"}, {"n": 151, "left": "Tight", "answer": "Loose"}, {"n": 152, "left": "Tiny", "answer": "Huge"}, {"n": 153, "left": "Tough", "answer": "Tender"}, {"n": 154, "left": "Transparent", "answer": "Opaque"}, {"n": 155, "left": "True", "answer": "False"}, {"n": 156, "left": "Unity", "answer": "Division"}, {"n": 157, "left": "Useful", "answer": "Useless"}, {"n": 158, "left": "Vacant", "answer": "Occupied"}, {"n": 159, "left": "Victory", "answer": "Defeat"}, {"n": 160, "left": "Visible", "answer": "Invisible"}, {"n": 161, "left": "Wealth", "answer": "Poverty"}, {"n": 162, "left": "Whisper", "answer": "Shout"}, {"n": 163, "left": "Wild", "answer": "Tame"}, {"n": 164, "left": "Young", "answer": "Old"}, {"n": 165, "left": "Alive", "answer": "Dead"}, {"n": 166, "left": "Above", "answer": "Below"}, {"n": 167, "left": "Absent", "answer": "Present"}, {"n": 168, "left": "Advance", "answer": "Retreat"}, {"n": 169, "left": "Advantage", "answer": "Disadvantage"}, {"n": 170, "left": "Ancient", "answer": "New"}, {"n": 171, "left": "Artificial", "answer": "Natural"}, {"n": 172, "left": "Asleep", "answer": "Awake"}, {"n": 173, "left": "Backward", "answer": "Forward"}, {"n": 174, "left": "Bless", "answer": "Curse"}, {"n": 175, "left": "Bottom", "answer": "Top"}, {"n": 176, "left": "Broad", "answer": "Narrow"}, {"n": 177, "left": "Ceiling", "answer": "Floor"}, {"n": 178, "left": "Cheap", "answer": "Costly"}, {"n": 179, "left": "Comfort", "answer": "Discomfort"}, {"n": 180, "left": "Compress", "answer": "Expand"}, {"n": 181, "left": "Continue", "answer": "Discontinue"}, {"n": 182, "left": "Courage", "answer": "Fear"}, {"n": 183, "left": "Dawn", "answer": "Dusk"}, {"n": 184, "left": "Delight", "answer": "Disgust"}, {"n": 185, "left": "Deny", "answer": "Admit"}, {"n": 186, "left": "Employer", "answer": "Employee"}, {"n": 187, "left": "Entrance", "answer": "Exit"}, {"n": 188, "left": "Export", "answer": "Import"}, {"n": 189, "left": "Float", "answer": "Sink"}, {"n": 190, "left": "Freedom", "answer": "Slavery"}, {"n": 191, "left": "Friend", "answer": "Enemy"}, {"n": 192, "left": "Heaven", "answer": "Hell"}, {"n": 193, "left": "Hero", "answer": "Villain"}, {"n": 194, "left": "Hopeful", "answer": "Hopeless"}, {"n": 195, "left": "Host", "answer": "Guest"}, {"n": 196, "left": "Knowledge", "answer": "Ignorance"}, {"n": 197, "left": "Liberty", "answer": "Captivity"}, {"n": 198, "left": "Peace", "answer": "War"}, {"n": 199, "left": "Victory", "answer": "Loss"}, {"n": 200, "left": "Visible", "answer": "Hidden"}];
+const answers = Array(DATA.length).fill("");
+let student = null;
+const $=id=>document.getElementById(id);
+
+function render(){
+  const host=$("words"); host.innerHTML="";
+  for(let c=0;c<4;c++) {
+    const col=document.createElement("div"); col.className="col";
+    DATA.slice(c*50,(c+1)*50).forEach(item=>{
+      const row=document.createElement("div"); row.className="row";
+      row.innerHTML=`<div class="num">${item.n}.</div>
+        <div class="word" title="${item.left}">${item.left}</div>
+        <div class="dash">–</div>
+        <input class="ans" data-i="${item.n-1}" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Antonym of ${item.left}">`;
+      col.appendChild(row);
+    });
+    host.appendChild(col);
+  }
+  [...document.querySelectorAll(".ans")].forEach(inp=>{
+    inp.addEventListener("input",e=>{
+      const i=Number(e.target.dataset.i); answers[i]=e.target.value.trim();
+      e.target.classList.toggle("filled",!!answers[i]);
+      updateProgress();
+      save();
+    });
+    inp.addEventListener("keydown",e=>{
+      if(e.key==="Enter") {
+        e.preventDefault();
+        const inputs=[...document.querySelectorAll(".ans")];
+        const k=inputs.indexOf(e.target);
+        if(k>=0 && k<inputs.length-1) inputs[k+1].focus();
+      }
+    });
+  });
+}
+function updateProgress(){
+  const done=answers.filter(x=>x.trim()).length;
+  $("counter").textContent=`${done}/200`;
+  $("bar").style.width=`${done/2}%`;
+  $("missingText").textContent=done===200?"Đã đủ 200 đáp án":`Còn ${200-done} ô trống`;
+  $("submitBtn").disabled=done!==200;
+}
+function save(){
+  if(!student) return;
+  localStorage.setItem("msuyen_antonyms_200",JSON.stringify({student,answers}));
+}
+function start(){
+  const name=$("studentName").value.trim(), cls=$("studentClass").value.trim();
+  if(!name||!cls){alert("Vui lòng nhập Họ và tên và Lớp.");return;}
+  student={name,className:cls,id:$("studentId").value.trim(),startedAt:Date.now()};
+  $("setup").style.display="none"; $("test").style.display="block";
+  render(); updateProgress(); save();
+  setTimeout(()=>document.querySelector(".ans").focus(),30);
+}
+function firstEmpty(){
+  const inputs=[...document.querySelectorAll(".ans")];
+  const idx=answers.findIndex(x=>!x.trim());
+  if(idx>=0){inputs[idx].scrollIntoView({behavior:"smooth",block:"center"});inputs[idx].focus();}
+}
+function submit(){
+  if(answers.some(x=>!x.trim())){firstEmpty();return;}
+  if(!confirm("Nộp bài 200 từ ngay? Sau khi nộp sẽ khóa câu trả lời.")) return;
+  [...document.querySelectorAll(".ans")].forEach(i=>i.disabled=true);
+  $("submitBtn").disabled=true;$("firstEmptyBtn").disabled=true;
+  $("finish").style.display="block";
+  localStorage.removeItem("msuyen_antonyms_200");
+  buildPrint();
+  $("finish").scrollIntoView({behavior:"smooth"});
+}
+function esc(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]));}
+function buildPrint(){
+  const rows=DATA.map((x,i)=>`<tr><td>${x.n}</td><td>${esc(x.left)}</td><td>${esc(answers[i])}</td></tr>`).join("");
+  $("printReport").innerHTML=`<div class="ph"><div class="pt">200 ENGLISH ANTONYMS — STUDENT SUBMISSION</div><div class="ps">Nguồn: Ms.Uyen</div></div>
+  <div class="pm">
+   <div><b>Học sinh:</b> ${esc(student.name)}</div>
+   <div><b>Lớp:</b> ${esc(student.className)}</div>
+   <div><b>SBD / Mã HS:</b> ${esc(student.id||"—")}</div>
+   <div><b>Hoàn thành:</b> 200/200</div>
+  </div>
+  <table><thead><tr><th style="width:8%">#</th><th style="width:42%">Từ cho sẵn</th><th>Học sinh trả lời</th></tr></thead><tbody>${rows}</tbody></table>
+  <div class="pf"><span>Nguồn: Ms.Uyen</span><span>Student submission</span></div>`;
+}
+function restore(){
+  try{
+    const raw=localStorage.getItem("msuyen_antonyms_200");
+    if(!raw)return;
+    const s=JSON.parse(raw);
+    if(!s.student||!Array.isArray(s.answers)||s.answers.length!==200)return;
+    if(confirm("Có bài 200 Antonyms đang làm dở. Tiếp tục?")) {
+      student=s.student;
+      s.answers.forEach((v,i)=>answers[i]=v||"");
+      $("setup").style.display="none"; $("test").style.display="block";
+      render();
+      [...document.querySelectorAll(".ans")].forEach((inp,i)=>{inp.value=answers[i];inp.classList.toggle("filled",!!answers[i]);});
+      updateProgress();
+    } else localStorage.removeItem("msuyen_antonyms_200");
+  }catch(e){localStorage.removeItem("msuyen_antonyms_200")}
+}
+$("startBtn").onclick=start;
+$("firstEmptyBtn").onclick=firstEmpty;
+$("submitBtn").onclick=submit;
+$("pdfBtn").onclick=()=>{buildPrint();window.print();};
+restore();
+</script>
+</body>
+</html>
